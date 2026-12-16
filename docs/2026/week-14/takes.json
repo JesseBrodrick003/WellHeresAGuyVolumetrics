@@ -1,0 +1,2288 @@
+{
+  "week": {
+    "ATL": {
+      "team_name": "Atlanta Falcons",
+      "take": "This passing game runs through D London: 12 targets, 31% of the share. D London also got 4 of the team's 8 red-zone targets, and that's where touchdowns come from.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "alpha",
+          "evidence": "D London: 30.8% target share (>= 28%)"
+        },
+        {
+          "key": "red_zone",
+          "evidence": "D London: 4 of 8 team red-zone targets"
+        }
+      ]
+    },
+    "BAL": {
+      "team_name": "Baltimore Ravens",
+      "take": "Z Flowers is the clear No. 1 here with 31% of the targets (9). J Cuevas got 2 of the team's 4 red-zone targets, and that's where touchdowns come from. Z Flowers did drop 2 balls, which is the kind of thing that costs you targets if it keeps up.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "alpha",
+          "evidence": "Z Flowers: 31.0% target share (>= 28%)"
+        },
+        {
+          "key": "red_zone",
+          "evidence": "J Cuevas: 2 of 4 team red-zone targets"
+        },
+        {
+          "key": "drops",
+          "evidence": "Z Flowers: 2 drops (FTN)"
+        }
+      ]
+    },
+    "BUF": {
+      "team_name": "Buffalo Bills",
+      "take": "Look at how tight K Shakir and D Moore are: 9 targets to 8. And D Moore had the bigger red-zone role (3 RZ to 1).",
+      "source": "template",
+      "signals": [
+        {
+          "key": "co_alpha",
+          "evidence": "K Shakir 27.3% vs D Moore 24.2% (gap <= 4%)"
+        }
+      ]
+    },
+    "CAR": {
+      "team_name": "Carolina Panthers",
+      "take": "This passing game runs through J Coker: 9 targets, 31% of the share. Notice T Tremble is trending up: 24% of the targets this week vs 10% coming in.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "alpha",
+          "evidence": "J Coker: 31.0% target share (>= 28%)"
+        },
+        {
+          "key": "riser",
+          "evidence": "T Tremble: 10% prior avg -> 24% (+14%)"
+        }
+      ]
+    },
+    "CHI": {
+      "team_name": "Chicago Bears",
+      "take": "With C Loveland not taking an offensive snap, K Raymond jumped to 30% of the targets after averaging 15%. If C Loveland is out another week, K Raymond is a sneaky pickup. Notice S Roush actually played 93% of the snaps but only got 1 target. L Burden did drop 2 balls, which is the kind of thing that costs you targets if it keeps up.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "absent",
+          "evidence": "C Loveland averaged 17% share before, 0 offensive snaps this week; K Raymond share 15% -> 30%, snaps 62% -> 48%"
+        },
+        {
+          "key": "snaps_no_looks",
+          "evidence": "S Roush: 93% snaps but 1 targets (4%)"
+        },
+        {
+          "key": "drops",
+          "evidence": "L Burden: 2 drops (FTN)"
+        }
+      ]
+    },
+    "CIN": {
+      "team_name": "Cincinnati Bengals",
+      "take": "This passing game runs through J Chase: 8 targets, 30% of the share. T Higgins got 3 of the team's 5 red-zone targets, and that's where touchdowns come from. C Brown had 5 targets out of the backfield (19%). That's real PPR value.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "alpha",
+          "evidence": "J Chase: 29.6% target share (>= 28%)"
+        },
+        {
+          "key": "red_zone",
+          "evidence": "T Higgins: 3 of 5 team red-zone targets"
+        },
+        {
+          "key": "rb_targets",
+          "evidence": "C Brown (RB): 19% target share"
+        }
+      ]
+    },
+    "CLE": {
+      "team_name": "Cleveland Browns",
+      "take": "This passing game runs through K Concepcion: 10 targets, 31% of the share. D Boston fell to 6% of the targets and only played 23% of the snaps after averaging 86%, so something kept him off the field. Check the injury report before reading anything into it. Notice D Sampson earned 6 targets while only playing 49% of the snaps. That's a guy getting open when he's out there.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "alpha",
+          "evidence": "K Concepcion: 31.2% target share (>= 28%)"
+        },
+        {
+          "key": "faller",
+          "evidence": "D Boston: 18% prior avg -> 6%; snaps 86% -> 23%"
+        },
+        {
+          "key": "part_time",
+          "evidence": "D Sampson: 19% target share on 49% snaps"
+        }
+      ]
+    },
+    "DEN": {
+      "team_name": "Denver Broncos",
+      "take": "R Harvey pulled 21% of the targets on just 37% of the snaps. If that snap share climbs, he's a sneaky add. A lot of targets spread around this week: 4 guys hit double-digit share and nobody topped 21%.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "part_time",
+          "evidence": "R Harvey: 21% target share on 37% snaps"
+        },
+        {
+          "key": "spread",
+          "evidence": "top share 21% (< 25%), 4 players >= 10%"
+        }
+      ]
+    },
+    "DET": {
+      "team_name": "Detroit Lions",
+      "take": "With J Gibbs not taking an offensive snap, notice S Vaki was out there for 42% of the snaps, up from 26%. The targets haven't caught up yet, but if J Gibbs is out another week, he's a sneaky pickup. A St. Brown is the clear No. 1 here with 39% of the targets (13). Notice J Williams is trending up: 30% of the targets this week vs 17% coming in. A St. Brown also got 5 of the team's 9 red-zone targets, and that's where touchdowns come from.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "absent",
+          "evidence": "J Gibbs averaged 17% share before, 0 offensive snaps this week; S Vaki share 4% -> 6%, snaps 26% -> 42%"
+        },
+        {
+          "key": "alpha",
+          "evidence": "A St. Brown: 39.4% target share (>= 28%)"
+        },
+        {
+          "key": "riser",
+          "evidence": "J Williams: 17% prior avg -> 30% (+13%)"
+        },
+        {
+          "key": "red_zone",
+          "evidence": "A St. Brown: 5 of 9 team red-zone targets"
+        }
+      ]
+    },
+    "GB": {
+      "team_name": "Green Bay Packers",
+      "take": "C Watson is the clear No. 1 here with 31% of the targets (11). Don't panic on M Golden: 17% of the looks this week, but he was at 28% coming in and still played 84% of the snaps. I'd buy low. C Watson also got 2 of the team's 3 red-zone targets, and that's where touchdowns come from.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "alpha",
+          "evidence": "C Watson: 31.4% target share (>= 28%)"
+        },
+        {
+          "key": "faller",
+          "evidence": "M Golden: 28% prior avg -> 17%; snaps 82% -> 84%"
+        },
+        {
+          "key": "red_zone",
+          "evidence": "C Watson: 2 of 3 team red-zone targets"
+        }
+      ]
+    },
+    "HOU": {
+      "team_name": "Houston Texans",
+      "take": "No one dominated here. 5 different players got 10%+ of the looks, which is fine for the offense and tough for fantasy. 49 targets total, so this team threw a ton. Don't expect every number here to repeat.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "spread",
+          "evidence": "top share 20% (< 25%), 5 players >= 10%"
+        },
+        {
+          "key": "volume_high",
+          "evidence": "49 team targets (>= 45)"
+        }
+      ]
+    },
+    "IND": {
+      "team_name": "Indianapolis Colts",
+      "take": "With K Allen not taking an offensive snap, L Treadwell jumped to 24% of the targets after averaging 10%. If K Allen is out another week, L Treadwell is a sneaky pickup. A Gould pulled 17% of the targets on just 56% of the snaps. If that snap share climbs, he's a sneaky add. No one dominated here. 4 different players got 10%+ of the looks, which is fine for the offense and tough for fantasy.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "absent",
+          "evidence": "K Allen averaged 22% share before, 0 offensive snaps this week; L Treadwell share 10% -> 24%, snaps 76% -> 83%"
+        },
+        {
+          "key": "part_time",
+          "evidence": "A Gould: 17% target share on 56% snaps"
+        },
+        {
+          "key": "spread",
+          "evidence": "top share 24% (< 25%), 4 players >= 10%"
+        }
+      ]
+    },
+    "JAX": {
+      "team_name": "Jacksonville Jaguars",
+      "take": "12 targets for J Meyers. That's 46% of the pie, and it went for 9-88, 1 TD. Any time a guy gets over 40% of the looks, you expect a big day, and he delivered. J Cameron's role is growing: 23% of the looks after averaging 9%. J Meyers also got all 3 of the team's red-zone targets, and that's where touchdowns come from.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "alpha_40",
+          "evidence": "J Meyers: 12/26 = 46.2% target share (>= 40%)"
+        },
+        {
+          "key": "riser",
+          "evidence": "J Cameron: 9% prior avg -> 23% (+14%)"
+        },
+        {
+          "key": "red_zone",
+          "evidence": "J Meyers: 3 of 3 team red-zone targets"
+        }
+      ]
+    },
+    "KC": {
+      "team_name": "Kansas City Chiefs",
+      "take": "This passing game runs through T Kelce: 10 targets, 32% of the share. T Kelce also got 2 of the team's 4 red-zone targets, and that's where touchdowns come from. No wide receiver played more than 65% of the snaps, so a rotation is capping everybody's ceiling.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "alpha",
+          "evidence": "T Kelce: 32.3% target share (>= 28%)"
+        },
+        {
+          "key": "red_zone",
+          "evidence": "T Kelce: 2 of 4 team red-zone targets"
+        },
+        {
+          "key": "rotation",
+          "evidence": "max WR snap share 65% (< 75%)"
+        }
+      ]
+    },
+    "LA": {
+      "team_name": "Los Angeles Rams",
+      "take": "P Nacua didn't play a snap, and T Higbee is the guy who soaked it up: 26% of the targets, up from 12%. Keep him in mind if P Nacua misses more time. Notice K Mumpfield is trending up: 21% of the targets this week vs 10% coming in. C Parkinson pulled 18% of the targets on just 59% of the snaps. If that snap share climbs, he's a sneaky add.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "absent",
+          "evidence": "P Nacua averaged 36% share before, 0 offensive snaps this week; T Higbee share 12% -> 26%, snaps 64% -> 63%"
+        },
+        {
+          "key": "riser",
+          "evidence": "K Mumpfield: 10% prior avg -> 21% (+11%)"
+        },
+        {
+          "key": "part_time",
+          "evidence": "C Parkinson: 18% target share on 59% snaps"
+        }
+      ]
+    },
+    "LAC": {
+      "team_name": "Los Angeles Chargers",
+      "take": "T Harris didn't play a snap, and Q Johnston is the guy who soaked it up: 32% of the targets, up from 13%. Keep him in mind if T Harris misses more time. L McConkey got 2 of the team's 3 red-zone targets, and that's where touchdowns come from.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "absent",
+          "evidence": "T Harris averaged 18% share before, 0 offensive snaps this week; Q Johnston share 13% -> 32%, snaps 79% -> 69%"
+        },
+        {
+          "key": "red_zone",
+          "evidence": "L McConkey: 2 of 3 team red-zone targets"
+        }
+      ]
+    },
+    "LV": {
+      "team_name": "Las Vegas Raiders",
+      "take": "This passing offense is a mess: no receiver cleared 75% of the snaps and nobody got a real share of the targets (top guy was 21%). Hard to trust anyone here until something changes. A Jeanty had 9 targets out of the backfield (21%). That's real PPR value. A Jeanty did drop 2 balls, which is the kind of thing that costs you targets if it keeps up.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "mess",
+          "evidence": "top share 21% (< 25%), 4 players >= 10%, max WR snaps 72%"
+        },
+        {
+          "key": "rb_targets",
+          "evidence": "A Jeanty (RB): 21% target share"
+        },
+        {
+          "key": "drops",
+          "evidence": "A Jeanty: 2 drops (FTN)"
+        }
+      ]
+    },
+    "MIA": {
+      "team_name": "Miami Dolphins",
+      "take": "M Washington didn't play a snap, and J Tolbert is the guy who soaked it up: 15% of the targets, up from 5%. Keep him in mind if M Washington misses more time. C Douglas fell to 10% of the targets after averaging 24%, and his snaps dropped to 53% from 80%. That looks like a role change, not noise, so I'd wait a week before buying. G Dulcich got 2 of the team's 4 red-zone targets, and that's where touchdowns come from.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "absent",
+          "evidence": "M Washington averaged 20% share before, 0 offensive snaps this week; J Tolbert share 5% -> 15%, snaps 19% -> 33%"
+        },
+        {
+          "key": "faller",
+          "evidence": "C Douglas: 24% prior avg -> 10%; snaps 80% -> 53%"
+        },
+        {
+          "key": "red_zone",
+          "evidence": "G Dulcich: 2 of 4 team red-zone targets"
+        }
+      ]
+    },
+    "MIN": {
+      "team_name": "Minnesota Vikings",
+      "take": "J Jefferson is the clear No. 1 here with 38% of the targets (14). T Hockenson commanded 22% of the targets at tight end, and that's a weekly-starter role at the position. J Jefferson did drop 2 balls, which is the kind of thing that costs you targets if it keeps up.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "alpha",
+          "evidence": "J Jefferson: 37.8% target share (>= 28%)"
+        },
+        {
+          "key": "te_role",
+          "evidence": "T Hockenson (TE): 22% target share"
+        },
+        {
+          "key": "drops",
+          "evidence": "J Jefferson: 2 drops (FTN)"
+        }
+      ]
+    },
+    "NE": {
+      "team_name": "New England Patriots",
+      "take": "With A Brown not taking an offensive snap, M Hollins jumped to 28% of the targets after averaging 18%. If A Brown is out another week, M Hollins is a sneaky pickup. R Stevenson had 5 targets out of the backfield (16%). That's real PPR value.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "absent",
+          "evidence": "A Brown averaged 22% share before, 0 offensive snaps this week; M Hollins share 18% -> 28%, snaps 70% -> 90%"
+        },
+        {
+          "key": "rb_targets",
+          "evidence": "R Stevenson (RB): 16% target share"
+        }
+      ]
+    },
+    "NO": {
+      "team_name": "New Orleans Saints",
+      "take": "This passing game runs through C Olave: 11 targets, 33% of the share. Notice J Johnson is trending up: 24% of the targets this week vs 11% coming in.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "alpha",
+          "evidence": "C Olave: 33.3% target share (>= 28%)"
+        },
+        {
+          "key": "riser",
+          "evidence": "J Johnson: 11% prior avg -> 24% (+13%)"
+        }
+      ]
+    },
+    "NYG": {
+      "team_name": "New York Giants",
+      "take": "I Likely ate 40% of the targets, 12 looks, and turned it into 7-66, 1 TD. When a receiver clears 40% of the targets, a monster game is usually coming, and that's exactly what we got. I Likely also got 2 of the team's 3 red-zone targets, and that's where touchdowns come from.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "alpha_40",
+          "evidence": "I Likely: 12/30 = 40.0% target share (>= 40%)"
+        },
+        {
+          "key": "red_zone",
+          "evidence": "I Likely: 2 of 3 team red-zone targets"
+        }
+      ]
+    },
+    "NYJ": {
+      "team_name": "New York Jets",
+      "take": "Notice B Hall earned 7 targets while only playing 45% of the snaps. That's a guy getting open when he's out there. A lot of targets spread around this week: 5 guys hit double-digit share and nobody topped 21%. B Hall did drop 2 balls, which is the kind of thing that costs you targets if it keeps up.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "part_time",
+          "evidence": "B Hall: 18% target share on 45% snaps"
+        },
+        {
+          "key": "spread",
+          "evidence": "top share 21% (< 25%), 5 players >= 10%"
+        },
+        {
+          "key": "drops",
+          "evidence": "B Hall: 2 drops (FTN)"
+        }
+      ]
+    },
+    "PHI": {
+      "team_name": "Philadelphia Eagles",
+      "take": "D Wicks didn't play a snap, and Z Ertz is the guy who soaked it up: 23% of the targets, up from 5%. Keep him in mind if D Wicks misses more time. Don't panic on D Smith: 15% of the looks this week, but he was at 38% coming in and still played 76% of the snaps. I'd buy low. A lot of targets spread around this week: 4 guys hit double-digit share and nobody topped 23%.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "absent",
+          "evidence": "D Wicks averaged 18% share before, 0 offensive snaps this week; Z Ertz share 5% -> 23%, snaps 24% -> 33%"
+        },
+        {
+          "key": "faller",
+          "evidence": "D Smith: 38% prior avg -> 15%; snaps 84% -> 76%"
+        },
+        {
+          "key": "spread",
+          "evidence": "top share 23% (< 25%), 4 players >= 10%"
+        }
+      ]
+    },
+    "PIT": {
+      "team_name": "Pittsburgh Steelers",
+      "take": "D Metcalf (23%) and J Warren (19%) are a lot closer than most people think. No one dominated here. 5 different players got 10%+ of the looks, which is fine for the offense and tough for fantasy.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "co_alpha",
+          "evidence": "D Metcalf 23.1% vs J Warren 19.2% (gap <= 4%)"
+        },
+        {
+          "key": "spread",
+          "evidence": "top share 23% (< 25%), 5 players >= 10%"
+        }
+      ]
+    },
+    "SEA": {
+      "team_name": "Seattle Seahawks",
+      "take": "J Smith-Njigba ate 47% of the targets, 9 looks, and turned it into 7-171, 3 TDs. When a receiver clears 40% of the targets, a monster game is usually coming, and that's exactly what we got. J Smith-Njigba also got 3 of the team's 6 red-zone targets, and that's where touchdowns come from. No wide receiver played more than 73% of the snaps, so a rotation is capping everybody's ceiling. Only 19 targets to go around, so even a big share doesn't buy much.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "alpha_40",
+          "evidence": "J Smith-Njigba: 9/19 = 47.4% target share (>= 40%)"
+        },
+        {
+          "key": "red_zone",
+          "evidence": "J Smith-Njigba: 3 of 6 team red-zone targets"
+        },
+        {
+          "key": "rotation",
+          "evidence": "max WR snap share 73% (< 75%)"
+        },
+        {
+          "key": "volume_low",
+          "evidence": "19 team targets (<= 22)"
+        }
+      ]
+    },
+    "SF": {
+      "team_name": "San Francisco 49ers",
+      "take": "D Samuel is the clear No. 1 here with 30% of the targets (8). M Evans only saw 11% of the targets after averaging 23%, even on 68% of the snaps. The role is still there. This is a buy-low window. No wide receiver played more than 68% of the snaps, so a rotation is capping everybody's ceiling.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "alpha",
+          "evidence": "D Samuel: 29.6% target share (>= 28%)"
+        },
+        {
+          "key": "faller",
+          "evidence": "M Evans: 23% prior avg -> 11%; snaps 56% -> 68%"
+        },
+        {
+          "key": "rotation",
+          "evidence": "max WR snap share 68% (< 75%)"
+        }
+      ]
+    },
+    "TB": {
+      "team_name": "Tampa Bay Buccaneers",
+      "take": "C Godwin didn't play a snap, and T Hurst is the guy who soaked it up: 21% of the targets, up from 13%. Keep him in mind if C Godwin misses more time. T Hurst also got 3 of the team's 6 red-zone targets, and that's where touchdowns come from. C Otton commanded 21% of the targets at tight end, and that's a weekly-starter role at the position.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "absent",
+          "evidence": "C Godwin averaged 19% share before, 0 offensive snaps this week; T Hurst share 13% -> 21%, snaps 54% -> 92%"
+        },
+        {
+          "key": "red_zone",
+          "evidence": "T Hurst: 3 of 6 team red-zone targets"
+        },
+        {
+          "key": "te_role",
+          "evidence": "C Otton (TE): 21% target share"
+        }
+      ]
+    },
+    "TEN": {
+      "team_name": "Tennessee Titans",
+      "take": "C Tate led the way with 11 targets (28%), with G Helm next at 10 (26%). W Robinson didn't play a snap, and G Helm is the guy who soaked it up: 26% of the targets, up from 10%. Keep him in mind if W Robinson misses more time. G Helm also got 2 of the team's 5 red-zone targets, and that's where touchdowns come from.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "leaders",
+          "evidence": "top two by targets"
+        },
+        {
+          "key": "absent",
+          "evidence": "W Robinson averaged 20% share before, 0 offensive snaps this week; G Helm share 10% -> 26%, snaps 78% -> 84%"
+        },
+        {
+          "key": "red_zone",
+          "evidence": "G Helm: 2 of 5 team red-zone targets"
+        }
+      ]
+    },
+    "WAS": {
+      "team_name": "Washington Commanders",
+      "take": "T McLaurin didn't play a snap, and C Okonkwo is the guy who soaked it up: 35% of the targets, up from 19%. Keep him in mind if T McLaurin misses more time. T Burks was on the field for 86% of the snaps and saw just 1 look. The routes are there; the targets aren't. Only 17 targets to go around, so even a big share doesn't buy much.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "absent",
+          "evidence": "T McLaurin averaged 18% share before, 0 offensive snaps this week; C Okonkwo share 19% -> 35%, snaps 69% -> 68%"
+        },
+        {
+          "key": "snaps_no_looks",
+          "evidence": "T Burks: 86% snaps but 1 targets (6%)"
+        },
+        {
+          "key": "volume_low",
+          "evidence": "17 team targets (<= 22)"
+        }
+      ]
+    }
+  },
+  "last4": {
+    "ARI": {
+      "team_name": "Arizona Cardinals",
+      "take": "T McBride leads this team at 32% of the targets over the last 4, but it's swung anywhere from 17% to 45% week to week. Expect some boom and some bust. H Wallace is trending the right way: 14% of the targets early in this stretch, 30% in the last two games. His snaps went from 39% to 53% too. Get him before everyone notices. Notice T Allgeier's snaps went from 50% to 78% over this stretch. The targets usually follow the snaps.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "alpha_swingy",
+          "evidence": "T McBride: 32.0% share over 4; weekly range 17%-45%"
+        },
+        {
+          "key": "trend_up",
+          "evidence": "H Wallace: 14% share in the first games of the window -> 30% in the latest"
+        },
+        {
+          "key": "snap_climb",
+          "evidence": "T Allgeier: snaps 50% -> 78%"
+        }
+      ],
+      "weeks": [
+        10,
+        11,
+        12,
+        13
+      ]
+    },
+    "ATL": {
+      "team_name": "Atlanta Falcons",
+      "take": "45 targets for D London over the last 4, 32% of the pie, and at least 28% every single week. I'm riding this. B Robinson is trending the right way: 11% of the targets early in this stretch, 19% in the last two games. Get him before everyone notices. D London also has 9 of the team's 25 red-zone targets over the last 4. That's the touchdown role.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "locked",
+          "evidence": "D London: 31.7% share over 4 games, never below 28%"
+        },
+        {
+          "key": "trend_up",
+          "evidence": "B Robinson: 11% share in the first games of the window -> 19% in the latest"
+        },
+        {
+          "key": "red_zone",
+          "evidence": "D London: 9 of 25 team RZ targets over 4"
+        }
+      ],
+      "weeks": [
+        10,
+        12,
+        13,
+        14
+      ]
+    },
+    "BAL": {
+      "team_name": "Baltimore Ravens",
+      "take": "Z Flowers leads this team at 26% of the targets over the last 4, but it's swung anywhere from 15% to 33% week to week. Expect some boom and some bust. Notice M Hibner's snaps went from 43% to 68% over this stretch. The targets usually follow the snaps. J Hill has 18 targets out of the backfield over the last 4. Steady PPR value.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "alpha_swingy",
+          "evidence": "Z Flowers: 25.6% share over 4; weekly range 15%-33%"
+        },
+        {
+          "key": "snap_climb",
+          "evidence": "M Hibner: snaps 43% -> 68%"
+        },
+        {
+          "key": "rb_targets",
+          "evidence": "J Hill (RB): 14% share over 4"
+        }
+      ],
+      "weeks": [
+        10,
+        11,
+        12,
+        14
+      ]
+    },
+    "BUF": {
+      "team_name": "Buffalo Bills",
+      "take": "Notice D Kincaid's share climbing: 5% to 19% over the last 4 games. His snaps went from 19% to 62% too. That's a role that's growing. K Shakir (24%) and D Moore (23%) are basically splitting the top role over the last 4 games.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "trend_up",
+          "evidence": "D Kincaid: 5% share in the first games of the window -> 19% in the latest"
+        },
+        {
+          "key": "co_alpha",
+          "evidence": "K Shakir 24.2% vs D Moore 22.7% over 4"
+        }
+      ],
+      "weeks": [
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    "CAR": {
+      "team_name": "Carolina Panthers",
+      "take": "T McMillan is the clear No. 1 over the last 4 games: 31 targets, 25% of the share. T Tremble is trending the right way: 5% of the targets early in this stretch, 19% in the last two games. Get him before everyone notices.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "alpha",
+          "evidence": "T McMillan: 25.2% share over 4 games"
+        },
+        {
+          "key": "trend_up",
+          "evidence": "T Tremble: 5% share in the first games of the window -> 19% in the latest"
+        }
+      ],
+      "weeks": [
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    "CHI": {
+      "team_name": "Chicago Bears",
+      "take": "R Odunze led the way with 26 targets (22%) over the last 4 games, with L Burden next at 21 (18%). Notice S Roush's snaps went from 68% to 86% over this stretch. The targets usually follow the snaps.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "leaders",
+          "evidence": "top two by targets"
+        },
+        {
+          "key": "snap_climb",
+          "evidence": "S Roush: snaps 68% -> 86%"
+        }
+      ],
+      "weeks": [
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    "CIN": {
+      "team_name": "Cincinnati Bengals",
+      "take": "J Chase owns this offense: 34% of the targets over the last 4 games, and he hasn't dipped below 22% in any of them. That's as safe as it gets. C Brown has 20 targets out of the backfield over the last 4. Steady PPR value.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "locked",
+          "evidence": "J Chase: 34.4% share over 4 games, never below 22%"
+        },
+        {
+          "key": "rb_targets",
+          "evidence": "C Brown (RB): 15% share over 4"
+        }
+      ],
+      "weeks": [
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    "CLE": {
+      "team_name": "Cleveland Browns",
+      "take": "H Fannin is trending the right way: 21% of the targets early in this stretch, 33% in the last two games. Get him before everyone notices. J Jeudy has 5 of the team's 9 red-zone targets over the last 4. That's the touchdown role. D Sampson has 19 targets out of the backfield over the last 4. Steady PPR value.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "trend_up",
+          "evidence": "H Fannin: 21% share in the first games of the window -> 33% in the latest"
+        },
+        {
+          "key": "red_zone",
+          "evidence": "J Jeudy: 5 of 9 team RZ targets over 4"
+        },
+        {
+          "key": "rb_targets",
+          "evidence": "D Sampson (RB): 15% share over 4"
+        }
+      ],
+      "weeks": [
+        10,
+        12,
+        13,
+        14
+      ]
+    },
+    "DAL": {
+      "team_name": "Dallas Cowboys",
+      "take": "44 targets for C Lamb over the last 4, 32% of the pie, and at least 27% every single week. I'm riding this. G Pickens' share has slipped from 34% to 25%, but he's still playing 75% of the snaps. The role is there. This is a buy-low window. Over the last 4 games, C Lamb and G Pickens have soaked up 63% of the targets. Nobody else here matters much for fantasy.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "locked",
+          "evidence": "C Lamb: 32.1% share over 4 games, never below 27%"
+        },
+        {
+          "key": "trend_down",
+          "evidence": "G Pickens: share 34% -> 25%; snaps 82% -> 75%"
+        },
+        {
+          "key": "condensed",
+          "evidence": "C Lamb + G Pickens = 62.8% of targets over 4"
+        }
+      ],
+      "weeks": [
+        10,
+        11,
+        12,
+        13
+      ]
+    },
+    "DEN": {
+      "team_name": "Denver Broncos",
+      "take": "Notice P Bryant's share climbing: 15% to 24% over the last 4 games. His snaps went from 57% to 70% too. That's a role that's growing. J Coleman is heading the wrong way: 20% of the targets early in this stretch, 3% lately, and his snaps fell from 76% to 50%. That's a real role change. P Bryant also has 4 of the team's 8 red-zone targets over the last 4. That's the touchdown role. Nobody has more than 19% of the targets over the last 4 games. This target tree is flat, so it's hard to trust anyone week to week.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "trend_up",
+          "evidence": "P Bryant: 15% share in the first games of the window -> 24% in the latest"
+        },
+        {
+          "key": "trend_down",
+          "evidence": "J Coleman: share 20% -> 3%; snaps 76% -> 50%"
+        },
+        {
+          "key": "red_zone",
+          "evidence": "P Bryant: 4 of 8 team RZ targets over 4"
+        },
+        {
+          "key": "spread",
+          "evidence": "top share over 4 games 19%"
+        }
+      ],
+      "weeks": [
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    "DET": {
+      "team_name": "Detroit Lions",
+      "take": "A St. Brown owns this offense: 31% of the targets over the last 4 games, and he hasn't dipped below 21% in any of them. That's as safe as it gets. A St. Brown also has 7 of the team's 18 red-zone targets over the last 4. That's the touchdown role.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "locked",
+          "evidence": "A St. Brown: 30.6% share over 4 games, never below 21%"
+        },
+        {
+          "key": "red_zone",
+          "evidence": "A St. Brown: 7 of 18 team RZ targets over 4"
+        }
+      ],
+      "weeks": [
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    "GB": {
+      "team_name": "Green Bay Packers",
+      "take": "C Watson is trending the right way: 16% of the targets early in this stretch, 28% in the last two games. His snaps went from 71% to 82% too. Get him before everyone notices. Notice J Jacobs' snaps went from 0% to 61% over this stretch. The targets usually follow the snaps.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "trend_up",
+          "evidence": "C Watson: 16% share in the first games of the window -> 28% in the latest"
+        },
+        {
+          "key": "snap_climb",
+          "evidence": "J Jacobs: snaps 0% -> 61%"
+        }
+      ],
+      "weeks": [
+        10,
+        12,
+        13,
+        14
+      ]
+    },
+    "HOU": {
+      "team_name": "Houston Texans",
+      "take": "Notice X Hutchinson's share climbing: 10% to 19% over the last 4 games. That's a role that's growing. Notice M Harrison's snaps went from 34% to 64% over this stretch. The targets usually follow the snaps. Nobody has more than 19% of the targets over the last 4 games. This target tree is flat, so it's hard to trust anyone week to week.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "trend_up",
+          "evidence": "X Hutchinson: 10% share in the first games of the window -> 19% in the latest"
+        },
+        {
+          "key": "snap_climb",
+          "evidence": "M Harrison: snaps 34% -> 64%"
+        },
+        {
+          "key": "spread",
+          "evidence": "top share over 4 games 19%"
+        }
+      ],
+      "weeks": [
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    "IND": {
+      "team_name": "Indianapolis Colts",
+      "take": "T Warren is trending the right way: 17% of the targets early in this stretch, 28% in the last two games. Get him before everyone notices. Notice J Taylor's snaps went from 68% to 88% over this stretch. The targets usually follow the snaps. Only about 25 targets a game over the last 4, which caps everyone's ceiling.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "trend_up",
+          "evidence": "T Warren: 17% share in the first games of the window -> 28% in the latest"
+        },
+        {
+          "key": "snap_climb",
+          "evidence": "J Taylor: snaps 68% -> 88%"
+        },
+        {
+          "key": "volume_low",
+          "evidence": "25.2 team targets per game over 4"
+        }
+      ],
+      "weeks": [
+        10,
+        11,
+        12,
+        14
+      ]
+    },
+    "JAX": {
+      "team_name": "Jacksonville Jaguars",
+      "take": "45 targets for J Meyers over the last 4, 32% of the pie, and at least 22% every single week. I'm riding this. P Washington didn't play in Week 13 and Week 14 after drawing 18% of the targets early in this stretch. If he's back, he should slide right back into that role, so watch his status. Notice J Cameron's snaps went from 54% to 93% over this stretch. The targets usually follow the snaps. J Meyers also has 12 of the team's 24 red-zone targets over the last 4. That's the touchdown role.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "locked",
+          "evidence": "J Meyers: 32.4% share over 4 games, never below 22%"
+        },
+        {
+          "key": "trend_down",
+          "evidence": "P Washington: share 18% -> 0%; snaps 41% -> 0%"
+        },
+        {
+          "key": "snap_climb",
+          "evidence": "J Cameron: snaps 54% -> 93%"
+        },
+        {
+          "key": "red_zone",
+          "evidence": "J Meyers: 12 of 24 team RZ targets over 4"
+        }
+      ],
+      "weeks": [
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    "KC": {
+      "team_name": "Kansas City Chiefs",
+      "take": "T Kelce led the way with 31 targets (23%) over the last 4 games, with J Downs next at 24 (18%). Notice K Walker's snaps went from 0% to 72% over this stretch. The targets usually follow the snaps.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "leaders",
+          "evidence": "top two by targets"
+        },
+        {
+          "key": "snap_climb",
+          "evidence": "K Walker: snaps 0% -> 72%"
+        }
+      ],
+      "weeks": [
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    "LA": {
+      "team_name": "Los Angeles Rams",
+      "take": "C Parkinson is trending the right way: 9% of the targets early in this stretch, 18% in the last two games. Get him before everyone notices. K Williams' share has slipped from 22% to 5%, but he's still playing 64% of the snaps. The role is there. This is a buy-low window. Notice K Mumpfield's snaps went from 76% to 94% over this stretch. The targets usually follow the snaps.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "trend_up",
+          "evidence": "C Parkinson: 9% share in the first games of the window -> 18% in the latest"
+        },
+        {
+          "key": "trend_down",
+          "evidence": "K Williams: share 22% -> 5%; snaps 50% -> 64%"
+        },
+        {
+          "key": "snap_climb",
+          "evidence": "K Mumpfield: snaps 76% -> 94%"
+        }
+      ],
+      "weeks": [
+        10,
+        12,
+        13,
+        14
+      ]
+    },
+    "LAC": {
+      "team_name": "Los Angeles Chargers",
+      "take": "30 targets for L McConkey over the last 4, 29% of the pie, and at least 20% every single week. I'm riding this. Notice Q Johnston's share climbing: 10% to 23% over the last 4 games. That's a role that's growing. T Harris didn't play in Week 14 after drawing 18% of the targets early in this stretch. If he's back, he should slide right back into that role, so watch his status. L McConkey also has 5 of the team's 13 red-zone targets over the last 4. That's the touchdown role.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "locked",
+          "evidence": "L McConkey: 29.1% share over 4 games, never below 20%"
+        },
+        {
+          "key": "trend_up",
+          "evidence": "Q Johnston: 10% share in the first games of the window -> 23% in the latest"
+        },
+        {
+          "key": "trend_down",
+          "evidence": "T Harris: share 18% -> 6%; snaps 67% -> 30%"
+        },
+        {
+          "key": "red_zone",
+          "evidence": "L McConkey: 5 of 13 team RZ targets over 4"
+        }
+      ],
+      "weeks": [
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    "LV": {
+      "team_name": "Las Vegas Raiders",
+      "take": "Notice M Mayer's share climbing: 11% to 25% over the last 4 games. That's a role that's growing. J Bech is heading the wrong way: 25% of the targets early in this stretch, 6% lately, and his snaps fell from 68% to 41%. That's a real role change. Nobody has more than 20% of the targets over the last 4 games. This target tree is flat, so it's hard to trust anyone week to week.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "trend_up",
+          "evidence": "M Mayer: 11% share in the first games of the window -> 25% in the latest"
+        },
+        {
+          "key": "trend_down",
+          "evidence": "J Bech: share 25% -> 6%; snaps 68% -> 41%"
+        },
+        {
+          "key": "spread",
+          "evidence": "top share over 4 games 20%"
+        }
+      ],
+      "weeks": [
+        10,
+        11,
+        12,
+        14
+      ]
+    },
+    "MIA": {
+      "team_name": "Miami Dolphins",
+      "take": "C Douglas is heading the wrong way: 26% of the targets early in this stretch, 18% lately, and his snaps fell from 80% to 62%. That's a real role change. C Douglas also has 6 of the team's 12 red-zone targets over the last 4. That's the touchdown role.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "trend_down",
+          "evidence": "C Douglas: share 26% -> 18%; snaps 80% -> 62%"
+        },
+        {
+          "key": "red_zone",
+          "evidence": "C Douglas: 6 of 12 team RZ targets over 4"
+        }
+      ],
+      "weeks": [
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    "MIN": {
+      "team_name": "Minnesota Vikings",
+      "take": "55 targets for J Jefferson over the last 4, 37% of the pie, and at least 21% every single week. I'm riding this. Notice T Hockenson's snaps went from 57% to 76% over this stretch. The targets usually follow the snaps.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "locked",
+          "evidence": "J Jefferson: 37.4% share over 4 games, never below 21%"
+        },
+        {
+          "key": "snap_climb",
+          "evidence": "T Hockenson: snaps 57% -> 76%"
+        }
+      ],
+      "weeks": [
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    "NE": {
+      "team_name": "New England Patriots",
+      "take": "Notice R Stevenson's snaps went from 59% to 80% over this stretch. The targets usually follow the snaps. Only about 26 targets a game over the last 4, which caps everyone's ceiling.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "snap_climb",
+          "evidence": "R Stevenson: snaps 59% -> 80%"
+        },
+        {
+          "key": "volume_low",
+          "evidence": "25.8 team targets per game over 4"
+        }
+      ],
+      "weeks": [
+        10,
+        12,
+        13,
+        14
+      ]
+    },
+    "NO": {
+      "team_name": "New Orleans Saints",
+      "take": "C Olave owns this offense: 33% of the targets over the last 4 games, and he hasn't dipped below 29% in any of them. That's as safe as it gets. J Johnson is trending the right way: 1% of the targets early in this stretch, 17% in the last two games. His snaps went from 19% to 48% too. Get him before everyone notices. D Vele has 7 of the team's 19 red-zone targets over the last 4. That's the touchdown role.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "locked",
+          "evidence": "C Olave: 33.3% share over 4 games, never below 29%"
+        },
+        {
+          "key": "trend_up",
+          "evidence": "J Johnson: 1% share in the first games of the window -> 17% in the latest"
+        },
+        {
+          "key": "red_zone",
+          "evidence": "D Vele: 7 of 19 team RZ targets over 4"
+        }
+      ],
+      "weeks": [
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    "NYG": {
+      "team_name": "New York Giants",
+      "take": "M Nabers is the clear No. 1 over the last 4 games: 33 targets, 27% of the share. Notice I Likely's share climbing: 8% to 36% over the last 4 games. That's a role that's growing.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "alpha",
+          "evidence": "M Nabers: 26.6% share over 4 games"
+        },
+        {
+          "key": "trend_up",
+          "evidence": "I Likely: 8% share in the first games of the window -> 36% in the latest"
+        }
+      ],
+      "weeks": [
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    "NYJ": {
+      "team_name": "New York Jets",
+      "take": "G Wilson owns this offense: 27% of the targets over the last 4 games, and he hasn't dipped below 21% in any of them. That's as safe as it gets. B Hall has 16 targets out of the backfield over the last 4. Steady PPR value.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "locked",
+          "evidence": "G Wilson: 27.1% share over 4 games, never below 21%"
+        },
+        {
+          "key": "rb_targets",
+          "evidence": "B Hall (RB): 14% share over 4"
+        }
+      ],
+      "weeks": [
+        10,
+        11,
+        12,
+        14
+      ]
+    },
+    "PHI": {
+      "team_name": "Philadelphia Eagles",
+      "take": "D Smith leads this team at 37% of the targets over the last 4, but it's swung anywhere from 15% to 57% week to week. Expect some boom and some bust. Only about 26 targets a game over the last 4, which caps everyone's ceiling.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "alpha_swingy",
+          "evidence": "D Smith: 36.9% share over 4; weekly range 15%-57%"
+        },
+        {
+          "key": "volume_low",
+          "evidence": "25.8 team targets per game over 4"
+        }
+      ],
+      "weeks": [
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    "PIT": {
+      "team_name": "Pittsburgh Steelers",
+      "take": "Notice P Freiermuth's share climbing: 10% to 18% over the last 4 games. His snaps went from 66% to 77% too. That's a role that's growing. G Bernard's share has slipped from 19% to 11%, but he's still playing 80% of the snaps. The role is there. This is a buy-low window. Notice D Metcalf's snaps went from 70% to 94% over this stretch. The targets usually follow the snaps. P Freiermuth also has 5 of the team's 11 red-zone targets over the last 4. That's the touchdown role.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "trend_up",
+          "evidence": "P Freiermuth: 10% share in the first games of the window -> 18% in the latest"
+        },
+        {
+          "key": "trend_down",
+          "evidence": "G Bernard: share 19% -> 11%; snaps 86% -> 80%"
+        },
+        {
+          "key": "snap_climb",
+          "evidence": "D Metcalf: snaps 70% -> 94%"
+        },
+        {
+          "key": "red_zone",
+          "evidence": "P Freiermuth: 5 of 11 team RZ targets over 4"
+        }
+      ],
+      "weeks": [
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    "SEA": {
+      "team_name": "Seattle Seahawks",
+      "take": "30 targets for J Smith-Njigba over the last 4, 41% of the pie, and at least 23% every single week. I'm riding this. R Shaheed is trending the right way: 8% of the targets early in this stretch, 17% in the last two games. Get him before everyone notices. A Barner's share has slipped from 21% to 13%, but he's still playing 82% of the snaps. The role is there. This is a buy-low window.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "locked",
+          "evidence": "J Smith-Njigba: 41.1% share over 4 games, never below 23%"
+        },
+        {
+          "key": "trend_up",
+          "evidence": "R Shaheed: 8% share in the first games of the window -> 17% in the latest"
+        },
+        {
+          "key": "trend_down",
+          "evidence": "A Barner: share 21% -> 13%; snaps 92% -> 82%"
+        }
+      ],
+      "weeks": [
+        10,
+        12,
+        13,
+        14
+      ]
+    },
+    "SF": {
+      "team_name": "San Francisco 49ers",
+      "take": "M Evans' share has slipped from 25% to 15%, but he's still playing 67% of the snaps. The role is there. This is a buy-low window. Nobody has more than 20% of the targets over the last 4 games. This target tree is flat, so it's hard to trust anyone week to week. C McCaffrey has 21 targets out of the backfield over the last 4. Steady PPR value.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "trend_down",
+          "evidence": "M Evans: share 25% -> 15%; snaps 55% -> 67%"
+        },
+        {
+          "key": "spread",
+          "evidence": "top share over 4 games 20%"
+        },
+        {
+          "key": "rb_targets",
+          "evidence": "C McCaffrey (RB): 17% share over 4"
+        }
+      ],
+      "weeks": [
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    "TB": {
+      "team_name": "Tampa Bay Buccaneers",
+      "take": "E Egbuka led the way with 27 targets (19%) over the last 4 games, with T Hurst next at 25 (17%). Nobody has more than 19% of the targets over the last 4 games. This target tree is flat, so it's hard to trust anyone week to week.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "leaders",
+          "evidence": "top two by targets"
+        },
+        {
+          "key": "spread",
+          "evidence": "top share over 4 games 19%"
+        }
+      ],
+      "weeks": [
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    "TEN": {
+      "team_name": "Tennessee Titans",
+      "take": "C Tate leads this team at 27% of the targets over the last 4, but it's swung anywhere from 18% to 36% week to week. Expect some boom and some bust. Notice X Restrepo's share climbing: 5% to 20% over the last 4 games. His snaps went from 16% to 59% too. That's a role that's growing. C Dike didn't play in Week 13 and Week 14 after drawing 24% of the targets early in this stretch. If he's back, he should slide right back into that role, so watch his status.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "alpha_swingy",
+          "evidence": "C Tate: 26.8% share over 4; weekly range 18%-36%"
+        },
+        {
+          "key": "trend_up",
+          "evidence": "X Restrepo: 5% share in the first games of the window -> 20% in the latest"
+        },
+        {
+          "key": "trend_down",
+          "evidence": "C Dike: share 24% -> 0%; snaps 86% -> 0%"
+        }
+      ],
+      "weeks": [
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    "WAS": {
+      "team_name": "Washington Commanders",
+      "take": "C Okonkwo is trending the right way: 19% of the targets early in this stretch, 29% in the last two games. Get him before everyone notices. A Williams didn't play in Week 13 and Week 14 after drawing 24% of the targets early in this stretch. If he's back, he should slide right back into that role, so watch his status. Notice T Burks' snaps went from 64% to 82% over this stretch. The targets usually follow the snaps.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "trend_up",
+          "evidence": "C Okonkwo: 19% share in the first games of the window -> 29% in the latest"
+        },
+        {
+          "key": "trend_down",
+          "evidence": "A Williams: share 24% -> 0%; snaps 77% -> 0%"
+        },
+        {
+          "key": "snap_climb",
+          "evidence": "T Burks: snaps 64% -> 82%"
+        }
+      ],
+      "weeks": [
+        11,
+        12,
+        13,
+        14
+      ]
+    }
+  },
+  "backfield": {
+    "ATL": {
+      "team_name": "Atlanta Falcons",
+      "take": "No committee here. B Robinson played 72% of the snaps and took 8 of 8 carries. That's been his job all 4 games (81% of the carries). K Herbert is the passing-down back: 4 targets (10% of the team's) on 28% of the snaps. That's real value in PPR.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "workhorse",
+          "evidence": "B Robinson: 72% snaps, 100% rush share"
+        },
+        {
+          "key": "pass_back",
+          "evidence": "K Herbert: 10% target share, 0% rush share"
+        }
+      ]
+    },
+    "BAL": {
+      "team_name": "Baltimore Ravens",
+      "take": "D Henry is the lead back (15 carries, 68%) but not a workhorse: he played 58% of the snaps and J Hill still got 4 carries. D Henry also got 2 of the team's 3 carries inside the 5. That's the touchdown role. J Hill is the passing-down back: 3 targets (10% of the team's) on 40% of the snaps. That's real value in PPR.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "lead_back",
+          "evidence": "D Henry: 68% rush share, 58% snaps"
+        },
+        {
+          "key": "goal_line",
+          "evidence": "D Henry: 2 of 3 carries inside the 5"
+        },
+        {
+          "key": "pass_back",
+          "evidence": "J Hill: 10% target share, 18% rush share"
+        }
+      ]
+    },
+    "BUF": {
+      "team_name": "Buffalo Bills",
+      "take": "J Cook is the lead back (14 carries, 64%) but not a workhorse: he played 60% of the snaps.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "lead_back",
+          "evidence": "J Cook: 64% rush share, 60% snaps"
+        }
+      ]
+    },
+    "CAR": {
+      "team_name": "Carolina Panthers",
+      "take": "No committee here. C Hubbard played 76% of the snaps and took 31 of 39 carries. That's been his job all 4 games (84% of the carries). C Hubbard also got all 6 of the team's carries inside the 5. That's the touchdown role.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "workhorse",
+          "evidence": "C Hubbard: 76% snaps, 79% rush share"
+        },
+        {
+          "key": "goal_line",
+          "evidence": "C Hubbard: 6 of 6 carries inside the 5"
+        }
+      ]
+    },
+    "CHI": {
+      "team_name": "Chicago Bears",
+      "take": "D Swift didn't play in Week 14 after taking 43% of the carries early in this stretch. K Monangai took 78% of the carries in Week 14. If D Swift sits again, K Monangai is the add. No committee here. K Monangai played 82% of the snaps and took 21 of 27 carries. K Monangai also got both of the team's carries inside the 5. That's the touchdown role.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "rb_missed",
+          "evidence": "D Swift: 43% rush share early, missed [14]"
+        },
+        {
+          "key": "workhorse",
+          "evidence": "K Monangai: 82% snaps, 78% rush share"
+        },
+        {
+          "key": "goal_line",
+          "evidence": "K Monangai: 2 of 2 carries inside the 5"
+        }
+      ]
+    },
+    "CIN": {
+      "team_name": "Cincinnati Bengals",
+      "take": "C Brown is the lead back (17 carries, 63%) but not a workhorse: he played 82% of the snaps and S Perine still got 6 carries. S Perine's grip on the backfield is slipping: 49% of the carries early in this stretch, 32% lately.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "lead_back",
+          "evidence": "C Brown: 63% rush share, 82% snaps"
+        },
+        {
+          "key": "rb_down",
+          "evidence": "S Perine: rush share 49% -> 32% over 4"
+        }
+      ]
+    },
+    "CLE": {
+      "team_name": "Cleveland Browns",
+      "take": "Q Judkins didn't play in Week 14 after taking 58% of the carries early in this stretch. R Sanders took 67% of the carries in Week 14. If Q Judkins sits again, R Sanders is the add. R Sanders is the lead back (24 carries, 67%) but not a workhorse: he played 51% of the snaps and D Sampson still got 10 carries. D Sampson is the passing-down back: 6 targets (19% of the team's) on 49% of the snaps. That's real value in PPR. D Sampson had 7 high-value touches (catches plus carries inside the 10). Those are the touches that score fantasy points.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "rb_missed",
+          "evidence": "Q Judkins: 58% rush share early, missed [14]"
+        },
+        {
+          "key": "lead_back",
+          "evidence": "R Sanders: 67% rush share, 51% snaps"
+        },
+        {
+          "key": "pass_back",
+          "evidence": "D Sampson: 19% target share, 28% rush share"
+        },
+        {
+          "key": "hvt",
+          "evidence": "D Sampson: 7 high-value touches"
+        }
+      ]
+    },
+    "DEN": {
+      "team_name": "Denver Broncos",
+      "take": "J Coleman is the lead back (14 carries, 78%) but not a workhorse: he played 46% of the snaps. R Harvey is the passing-down back: 7 targets (21% of the team's) on 37% of the snaps. That's real value in PPR. R Harvey had 7 high-value touches (catches plus carries inside the 10). Those are the touches that score fantasy points.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "lead_back",
+          "evidence": "J Coleman: 78% rush share, 46% snaps"
+        },
+        {
+          "key": "pass_back",
+          "evidence": "R Harvey: 21% target share, 11% rush share"
+        },
+        {
+          "key": "hvt",
+          "evidence": "R Harvey: 7 high-value touches"
+        }
+      ]
+    },
+    "DET": {
+      "team_name": "Detroit Lions",
+      "take": "J Gibbs didn't play in Week 14 after taking 80% of the carries early in this stretch. I Pacheco took 56% of the carries in Week 14. If J Gibbs sits again, I Pacheco is the add. I Pacheco is the lead back (15 carries, 56%) but not a workhorse: he played 42% of the snaps and S Vaki still got 7 carries.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "rb_missed",
+          "evidence": "J Gibbs: 80% rush share early, missed [14]"
+        },
+        {
+          "key": "lead_back",
+          "evidence": "I Pacheco: 56% rush share, 42% snaps"
+        }
+      ]
+    },
+    "GB": {
+      "team_name": "Green Bay Packers",
+      "take": "J Jacobs is the lead back (19 carries, 76%) but not a workhorse: he played 57% of the snaps. K Johnson's grip on the backfield is slipping: 60% of the carries early in this stretch, 10% lately.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "lead_back",
+          "evidence": "J Jacobs: 76% rush share, 57% snaps"
+        },
+        {
+          "key": "rb_down",
+          "evidence": "K Johnson: rush share 60% -> 10% over 4"
+        }
+      ]
+    },
+    "HOU": {
+      "team_name": "Houston Texans",
+      "take": "D Montgomery didn't play in Week 14 after taking 66% of the carries early in this stretch. W Marks took 52% of the carries in Week 14. If D Montgomery sits again, W Marks is the add. This is a committee: W Marks 52% of the carries, J Jordan 48%. W Marks has the passing-down edge with 5 targets to 3. Hard to trust either as more than a flex. W Marks also got both of the team's carries inside the 5. That's the touchdown role.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "rb_missed",
+          "evidence": "D Montgomery: 66% rush share early, missed [14]"
+        },
+        {
+          "key": "committee",
+          "evidence": "W Marks 52% / J Jordan 48% of carries"
+        },
+        {
+          "key": "goal_line",
+          "evidence": "W Marks: 2 of 2 carries inside the 5"
+        }
+      ]
+    },
+    "IND": {
+      "team_name": "Indianapolis Colts",
+      "take": "No committee here. J Taylor played 88% of the snaps and took 31 of 41 carries. That's been his job all 4 games (66% of the carries). J Taylor also got all 4 of the team's carries inside the 5. That's the touchdown role.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "workhorse",
+          "evidence": "J Taylor: 88% snaps, 76% rush share"
+        },
+        {
+          "key": "goal_line",
+          "evidence": "J Taylor: 4 of 4 carries inside the 5"
+        }
+      ]
+    },
+    "JAX": {
+      "team_name": "Jacksonville Jaguars",
+      "take": "B Tuten is the lead back (20 carries, 62%) but not a workhorse: he played 58% of the snaps and J Dobbins still got 9 carries.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "lead_back",
+          "evidence": "B Tuten: 62% rush share, 58% snaps"
+        }
+      ]
+    },
+    "KC": {
+      "team_name": "Kansas City Chiefs",
+      "take": "No committee here. K Walker played 81% of the snaps and took 19 of 22 carries. E Johnson's grip on the backfield is slipping: 84% of the carries early in this stretch, 5% lately.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "workhorse",
+          "evidence": "K Walker: 81% snaps, 86% rush share"
+        },
+        {
+          "key": "rb_down",
+          "evidence": "E Johnson: rush share 84% -> 5% over 4"
+        }
+      ]
+    },
+    "LA": {
+      "team_name": "Los Angeles Rams",
+      "take": "This is a committee: B Corum 61% of the carries, K Williams 33%. B Corum has the passing-down edge with 1 targets to 0. Hard to trust either as more than a flex.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "committee",
+          "evidence": "B Corum 61% / K Williams 33% of carries"
+        }
+      ]
+    },
+    "LAC": {
+      "team_name": "Los Angeles Chargers",
+      "take": "O Hampton is a true workhorse: 74% of the snaps and 89% of the carries (16). That's been his job all 4 games (74% of the carries). O Hampton also got 3 of the team's 4 carries inside the 5. That's the touchdown role.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "workhorse",
+          "evidence": "O Hampton: 74% snaps, 89% rush share"
+        },
+        {
+          "key": "goal_line",
+          "evidence": "O Hampton: 3 of 4 carries inside the 5"
+        }
+      ]
+    },
+    "LV": {
+      "team_name": "Las Vegas Raiders",
+      "take": "This is a committee: A Jeanty 62% of the carries, M Washington 31%. A Jeanty has the passing-down edge with 9 targets to 0. Hard to trust either as more than a flex.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "committee",
+          "evidence": "A Jeanty 62% / M Washington 31% of carries"
+        }
+      ]
+    },
+    "MIA": {
+      "team_name": "Miami Dolphins",
+      "take": "O Gordon didn't play in Week 14 after taking 71% of the carries early in this stretch. K Allen took 52% of the carries in Week 14. If O Gordon sits again, K Allen is the add. This is a committee: K Allen 52% of the carries, J Wright 31%. J Wright has the passing-down edge with 3 targets to 2. Hard to trust either as more than a flex.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "rb_missed",
+          "evidence": "O Gordon: 71% rush share early, missed [14]"
+        },
+        {
+          "key": "committee",
+          "evidence": "K Allen 52% / J Wright 31% of carries"
+        }
+      ]
+    },
+    "MIN": {
+      "team_name": "Minnesota Vikings",
+      "take": "This is a committee: J Mason 50% of the carries, A Jones 42%. A Jones has the passing-down edge with 4 targets to 1. Hard to trust either as more than a flex.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "committee",
+          "evidence": "J Mason 50% / A Jones 42% of carries"
+        }
+      ]
+    },
+    "NE": {
+      "team_name": "New England Patriots",
+      "take": "R Stevenson is the lead back (13 carries, 62%) but not a workhorse: he played 77% of the snaps and C Kiner still got 5 carries.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "lead_back",
+          "evidence": "R Stevenson: 62% rush share, 77% snaps"
+        }
+      ]
+    },
+    "NO": {
+      "team_name": "New Orleans Saints",
+      "take": "T Etienne is the lead back (10 carries, 62%) but not a workhorse: he played 59% of the snaps and A Estime still got 4 carries. Notice A Estime's carries climbing: 13% of the rush share early in this stretch, 37% in the last two games.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "lead_back",
+          "evidence": "T Etienne: 62% rush share, 59% snaps"
+        },
+        {
+          "key": "rb_up",
+          "evidence": "A Estime: rush share 13% -> 37% over 4"
+        }
+      ]
+    },
+    "NYG": {
+      "team_name": "New York Giants",
+      "take": "C Skattebo didn't play in Week 13 after taking 63% of the carries early in this stretch. D Singletary took 18% of the carries in Week 14. If C Skattebo sits again, D Singletary is the add.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "rb_missed",
+          "evidence": "C Skattebo: 63% rush share early, missed [13]"
+        }
+      ]
+    },
+    "NYJ": {
+      "team_name": "New York Jets",
+      "take": "This is a committee: B Allen 57% of the carries, B Hall 39%. B Hall has the passing-down edge with 7 targets to 3. Hard to trust either as more than a flex.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "committee",
+          "evidence": "B Allen 57% / B Hall 39% of carries"
+        }
+      ]
+    },
+    "PHI": {
+      "team_name": "Philadelphia Eagles",
+      "take": "S Barkley is the lead back (10 carries, 77%) but not a workhorse: he played 59% of the snaps. W Shipley's grip on the backfield is slipping: 42% of the carries early in this stretch, 13% lately.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "lead_back",
+          "evidence": "S Barkley: 77% rush share, 59% snaps"
+        },
+        {
+          "key": "rb_down",
+          "evidence": "W Shipley: rush share 42% -> 13% over 4"
+        }
+      ]
+    },
+    "PIT": {
+      "team_name": "Pittsburgh Steelers",
+      "take": "This is a committee: J Warren 65% of the carries, R Dowdle 30%. J Warren has the passing-down edge with 5 targets to 3. Hard to trust either as more than a flex.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "committee",
+          "evidence": "J Warren 65% / R Dowdle 30% of carries"
+        }
+      ]
+    },
+    "SEA": {
+      "team_name": "Seattle Seahawks",
+      "take": "This is a committee: Z Charbonnet 60% of the carries, E Wilson 33%. Z Charbonnet has the passing-down edge with 2 targets to 1. Hard to trust either as more than a flex. Z Charbonnet had 6 high-value touches (catches plus carries inside the 10). Those are the touches that score fantasy points.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "committee",
+          "evidence": "Z Charbonnet 60% / E Wilson 33% of carries"
+        },
+        {
+          "key": "hvt",
+          "evidence": "Z Charbonnet: 6 high-value touches"
+        }
+      ]
+    },
+    "SF": {
+      "team_name": "San Francisco 49ers",
+      "take": "C McCaffrey is the lead back (16 carries, 59%) but not a workhorse: he played 74% of the snaps and K Black still got 6 carries. K Juszczyk is the passing-down back: 3 targets (11% of the team's) on 52% of the snaps. That's real value in PPR. K Black scored 13.0 PPR on usage worth about 5.0. He's beating his workload by a lot, so don't bank on that every week.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "lead_back",
+          "evidence": "C McCaffrey: 59% rush share, 74% snaps"
+        },
+        {
+          "key": "pass_back",
+          "evidence": "K Juszczyk: 11% target share, 4% rush share"
+        },
+        {
+          "key": "over_xfp",
+          "evidence": "K Black: 13.0 PPR on 5.0 expected"
+        }
+      ]
+    },
+    "TB": {
+      "team_name": "Tampa Bay Buccaneers",
+      "take": "B Irving is a true workhorse: 74% of the snaps and 81% of the carries (17). That's been his job all 4 games (88% of the carries). B Irving had 7 high-value touches (catches plus carries inside the 10). Those are the touches that score fantasy points.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "workhorse",
+          "evidence": "B Irving: 74% snaps, 81% rush share"
+        },
+        {
+          "key": "hvt",
+          "evidence": "B Irving: 7 high-value touches"
+        }
+      ]
+    },
+    "TEN": {
+      "team_name": "Tennessee Titans",
+      "take": "No committee here. T Pollard played 91% of the snaps and took 18 of 21 carries. That's been his job all 4 games (86% of the carries). T Pollard also got both of the team's carries inside the 5. That's the touchdown role.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "workhorse",
+          "evidence": "T Pollard: 91% snaps, 86% rush share"
+        },
+        {
+          "key": "goal_line",
+          "evidence": "T Pollard: 2 of 2 carries inside the 5"
+        }
+      ]
+    },
+    "WAS": {
+      "team_name": "Washington Commanders",
+      "take": "J Croskey-Merritt is the lead back (17 carries, 57%) but not a workhorse: he played 53% of the snaps and A Ekeler still got 5 carries. J Croskey-Merritt also got 3 of the team's 4 carries inside the 5. That's the touchdown role.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "lead_back",
+          "evidence": "J Croskey-Merritt: 57% rush share, 53% snaps"
+        },
+        {
+          "key": "goal_line",
+          "evidence": "J Croskey-Merritt: 3 of 4 carries inside the 5"
+        }
+      ]
+    },
+    "ARI-rolling": {
+      "team_name": "Arizona Cardinals",
+      "take": "B Knight didn't play in Week 13 after taking 43% of the carries early in this stretch. T Allgeier took 78% of the carries in Week 13. If B Knight sits again, T Allgeier is the add. T Allgeier is the lead back (62 carries, 63%) but not a workhorse: he played 67% of the snaps and B Knight still got 20 carries.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "rb_missed",
+          "evidence": "B Knight: 43% rush share early, missed [13]"
+        },
+        {
+          "key": "lead_back",
+          "evidence": "T Allgeier: 63% rush share, 67% snaps"
+        }
+      ]
+    },
+    "ATL-rolling": {
+      "team_name": "Atlanta Falcons",
+      "take": "No committee here. B Robinson played 78% of the snaps and took 66 of 81 carries. B Robinson also got 4 of the team's 6 carries inside the 5. That's the touchdown role.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "workhorse",
+          "evidence": "B Robinson: 78% snaps, 81% rush share"
+        },
+        {
+          "key": "goal_line",
+          "evidence": "B Robinson: 4 of 6 carries inside the 5"
+        }
+      ]
+    },
+    "BAL-rolling": {
+      "team_name": "Baltimore Ravens",
+      "take": "D Henry is the lead back (58 carries, 63%) but not a workhorse: he played 55% of the snaps and J Hill still got 21 carries. D Henry also got 7 of the team's 9 carries inside the 5. That's the touchdown role. J Hill is the passing-down back: 18 targets (14% of the team's) on 47% of the snaps. That's real value in PPR.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "lead_back",
+          "evidence": "D Henry: 63% rush share, 55% snaps"
+        },
+        {
+          "key": "goal_line",
+          "evidence": "D Henry: 7 of 9 carries inside the 5"
+        },
+        {
+          "key": "pass_back",
+          "evidence": "J Hill: 14% target share, 23% rush share"
+        }
+      ]
+    },
+    "BUF-rolling": {
+      "team_name": "Buffalo Bills",
+      "take": "J Cook is the lead back (83 carries, 76%) but not a workhorse: he played 60% of the snaps and R Davis still got 6 carries. J Cook also got 5 of the team's 10 carries inside the 5. That's the touchdown role. T Johnson is the passing-down back: 13 targets (10% of the team's) on 31% of the snaps. That's real value in PPR.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "lead_back",
+          "evidence": "J Cook: 76% rush share, 60% snaps"
+        },
+        {
+          "key": "goal_line",
+          "evidence": "J Cook: 5 of 10 carries inside the 5"
+        },
+        {
+          "key": "pass_back",
+          "evidence": "T Johnson: 10% target share, 4% rush share"
+        }
+      ]
+    },
+    "CAR-rolling": {
+      "team_name": "Carolina Panthers",
+      "take": "No committee here. C Hubbard played 83% of the snaps and took 94 of 112 carries. C Hubbard also got 13 of the team's 14 carries inside the 5. That's the touchdown role.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "workhorse",
+          "evidence": "C Hubbard: 83% snaps, 84% rush share"
+        },
+        {
+          "key": "goal_line",
+          "evidence": "C Hubbard: 13 of 14 carries inside the 5"
+        }
+      ]
+    },
+    "CHI-rolling": {
+      "team_name": "Chicago Bears",
+      "take": "D Swift didn't play in Week 14 after taking 43% of the carries early in this stretch. K Monangai took 78% of the carries in Week 14. If D Swift sits again, K Monangai is the add. K Monangai got all 5 of the team's carries inside the 5. That's the touchdown role. D Swift had 10 high-value touches (catches plus carries inside the 10). Those are the touches that score fantasy points.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "rb_missed",
+          "evidence": "D Swift: 43% rush share early, missed [14]"
+        },
+        {
+          "key": "goal_line",
+          "evidence": "K Monangai: 5 of 5 carries inside the 5"
+        },
+        {
+          "key": "hvt",
+          "evidence": "D Swift: 10 high-value touches"
+        }
+      ]
+    },
+    "CIN-rolling": {
+      "team_name": "Cincinnati Bengals",
+      "take": "This is a committee: C Brown 46% of the carries, S Perine 39%. C Brown has the passing-down edge with 20 targets to 5. Hard to trust either as more than a flex. S Perine also got 3 of the team's 7 carries inside the 5. That's the touchdown role.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "committee",
+          "evidence": "C Brown 46% / S Perine 39% of carries"
+        },
+        {
+          "key": "goal_line",
+          "evidence": "S Perine: 3 of 7 carries inside the 5"
+        }
+      ]
+    },
+    "CLE-rolling": {
+      "team_name": "Cleveland Browns",
+      "take": "Q Judkins didn't play in Week 14 after taking 58% of the carries early in this stretch. R Sanders took 67% of the carries in Week 14. If Q Judkins sits again, R Sanders is the add. D Sampson is the passing-down back: 19 targets (15% of the team's) on 48% of the snaps. That's real value in PPR. D Sampson had 15 high-value touches (catches plus carries inside the 10). Those are the touches that score fantasy points. R Sanders had 28 touches but only 1 high-value ones. That's empty volume, so he needs long runs to pay off.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "rb_missed",
+          "evidence": "Q Judkins: 58% rush share early, missed [14]"
+        },
+        {
+          "key": "pass_back",
+          "evidence": "D Sampson: 15% target share, 21% rush share"
+        },
+        {
+          "key": "hvt",
+          "evidence": "D Sampson: 15 high-value touches"
+        },
+        {
+          "key": "empty_volume",
+          "evidence": "R Sanders: 28 touches, 1 high-value"
+        }
+      ]
+    },
+    "DAL-rolling": {
+      "team_name": "Dallas Cowboys",
+      "take": "No committee here. J Williams played 71% of the snaps and took 77 of 105 carries. J Williams also got all 7 of the team's carries inside the 5. That's the touchdown role.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "workhorse",
+          "evidence": "J Williams: 71% snaps, 73% rush share"
+        },
+        {
+          "key": "goal_line",
+          "evidence": "J Williams: 7 of 7 carries inside the 5"
+        }
+      ]
+    },
+    "DEN-rolling": {
+      "team_name": "Denver Broncos",
+      "take": "J Coleman is the lead back (71 carries, 64%) but not a workhorse: he played 63% of the snaps and T Badie still got 9 carries. J Coleman also got 4 of the team's 7 carries inside the 5. That's the touchdown role.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "lead_back",
+          "evidence": "J Coleman: 64% rush share, 63% snaps"
+        },
+        {
+          "key": "goal_line",
+          "evidence": "J Coleman: 4 of 7 carries inside the 5"
+        }
+      ]
+    },
+    "DET-rolling": {
+      "team_name": "Detroit Lions",
+      "take": "J Gibbs didn't play in Week 14 after taking 80% of the carries early in this stretch. I Pacheco took 56% of the carries in Week 14. If J Gibbs sits again, I Pacheco is the add. J Gibbs also got 7 of the team's 10 carries inside the 5. That's the touchdown role. I Pacheco had 16 touches but only 2 high-value ones. That's empty volume, so he needs long runs to pay off.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "rb_missed",
+          "evidence": "J Gibbs: 80% rush share early, missed [14]"
+        },
+        {
+          "key": "goal_line",
+          "evidence": "J Gibbs: 7 of 10 carries inside the 5"
+        },
+        {
+          "key": "empty_volume",
+          "evidence": "I Pacheco: 16 touches, 2 high-value"
+        }
+      ]
+    },
+    "GB-rolling": {
+      "team_name": "Green Bay Packers",
+      "take": "Notice J Jacobs' carries climbing: 0% of the rush share early in this stretch, 73% in the last two games. K Johnson's grip on the backfield is slipping: 60% of the carries early in this stretch, 10% lately. C Brooks had 9 high-value touches (catches plus carries inside the 10). Those are the touches that score fantasy points.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "rb_up",
+          "evidence": "J Jacobs: rush share 0% -> 73% over 4"
+        },
+        {
+          "key": "rb_down",
+          "evidence": "K Johnson: rush share 60% -> 10% over 4"
+        },
+        {
+          "key": "hvt",
+          "evidence": "C Brooks: 9 high-value touches"
+        }
+      ]
+    },
+    "HOU-rolling": {
+      "team_name": "Houston Texans",
+      "take": "D Montgomery didn't play in Week 14 after taking 66% of the carries early in this stretch. W Marks took 52% of the carries in Week 14. If D Montgomery sits again, W Marks is the add. W Marks got both of the team's carries inside the 5. That's the touchdown role. W Marks had 13 high-value touches (catches plus carries inside the 10). Those are the touches that score fantasy points.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "rb_missed",
+          "evidence": "D Montgomery: 66% rush share early, missed [14]"
+        },
+        {
+          "key": "goal_line",
+          "evidence": "W Marks: 2 of 2 carries inside the 5"
+        },
+        {
+          "key": "hvt",
+          "evidence": "W Marks: 13 high-value touches"
+        }
+      ]
+    },
+    "IND-rolling": {
+      "team_name": "Indianapolis Colts",
+      "take": "No committee here. J Taylor played 80% of the snaps and took 79 of 120 carries. J Taylor also got 7 of the team's 11 carries inside the 5. That's the touchdown role. S McGowan had 16 touches but only 2 high-value ones. That's empty volume, so he needs long runs to pay off.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "workhorse",
+          "evidence": "J Taylor: 80% snaps, 66% rush share"
+        },
+        {
+          "key": "goal_line",
+          "evidence": "J Taylor: 7 of 11 carries inside the 5"
+        },
+        {
+          "key": "empty_volume",
+          "evidence": "S McGowan: 16 touches, 2 high-value"
+        }
+      ]
+    },
+    "JAX-rolling": {
+      "team_name": "Jacksonville Jaguars",
+      "take": "C Rodriguez got 4 of the team's 6 carries inside the 5. That's the touchdown role. B Tuten had 8 high-value touches (catches plus carries inside the 10). Those are the touches that score fantasy points.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "goal_line",
+          "evidence": "C Rodriguez: 4 of 6 carries inside the 5"
+        },
+        {
+          "key": "hvt",
+          "evidence": "B Tuten: 8 high-value touches"
+        }
+      ]
+    },
+    "KC-rolling": {
+      "team_name": "Kansas City Chiefs",
+      "take": "This is a committee: E Johnson 46% of the carries, K Walker 42%. E Johnson has the passing-down edge with 11 targets to 7. Hard to trust either as more than a flex. E Johnson also got 2 of the team's 4 carries inside the 5. That's the touchdown role.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "committee",
+          "evidence": "E Johnson 46% / K Walker 42% of carries"
+        },
+        {
+          "key": "goal_line",
+          "evidence": "E Johnson: 2 of 4 carries inside the 5"
+        }
+      ]
+    },
+    "LA-rolling": {
+      "team_name": "Los Angeles Rams",
+      "take": "B Corum is the lead back (79 carries, 59%) but not a workhorse: he played 60% of the snaps and K Williams still got 34 carries. B Corum also got 6 of the team's 7 carries inside the 5. That's the touchdown role. K Williams is the passing-down back: 12 targets (12% of the team's) on 56% of the snaps. That's real value in PPR. R Rivers had 15 touches but only 0 high-value ones. That's empty volume, so he needs long runs to pay off.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "lead_back",
+          "evidence": "B Corum: 59% rush share, 60% snaps"
+        },
+        {
+          "key": "goal_line",
+          "evidence": "B Corum: 6 of 7 carries inside the 5"
+        },
+        {
+          "key": "pass_back",
+          "evidence": "K Williams: 12% target share, 26% rush share"
+        },
+        {
+          "key": "empty_volume",
+          "evidence": "R Rivers: 15 touches, 0 high-value"
+        }
+      ]
+    },
+    "LAC-rolling": {
+      "team_name": "Los Angeles Chargers",
+      "take": "O Hampton is the lead back (68 carries, 74%) but not a workhorse: he played 63% of the snaps and K Vidal still got 12 carries. O Hampton also got 5 of the team's 7 carries inside the 5. That's the touchdown role.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "lead_back",
+          "evidence": "O Hampton: 74% rush share, 63% snaps"
+        },
+        {
+          "key": "goal_line",
+          "evidence": "O Hampton: 5 of 7 carries inside the 5"
+        }
+      ]
+    },
+    "LV-rolling": {
+      "team_name": "Las Vegas Raiders",
+      "take": "This is a committee: A Jeanty 54% of the carries, M Washington 37%. A Jeanty has the passing-down edge with 24 targets to 2. Hard to trust either as more than a flex. A Jeanty had 19 high-value touches (catches plus carries inside the 10). Those are the touches that score fantasy points.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "committee",
+          "evidence": "A Jeanty 54% / M Washington 37% of carries"
+        },
+        {
+          "key": "hvt",
+          "evidence": "A Jeanty: 19 high-value touches"
+        }
+      ]
+    },
+    "MIA-rolling": {
+      "team_name": "Miami Dolphins",
+      "take": "O Gordon didn't play in Week 14 after taking 71% of the carries early in this stretch. K Allen took 52% of the carries in Week 14. If O Gordon sits again, K Allen is the add. O Gordon had 11 high-value touches (catches plus carries inside the 10). Those are the touches that score fantasy points. K Allen had 21 touches but only 2 high-value ones. That's empty volume, so he needs long runs to pay off.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "rb_missed",
+          "evidence": "O Gordon: 71% rush share early, missed [14]"
+        },
+        {
+          "key": "hvt",
+          "evidence": "O Gordon: 11 high-value touches"
+        },
+        {
+          "key": "empty_volume",
+          "evidence": "K Allen: 21 touches, 2 high-value"
+        }
+      ]
+    },
+    "MIN-rolling": {
+      "team_name": "Minnesota Vikings",
+      "take": "This is a committee: J Mason 51% of the carries, A Jones 40%. A Jones has the passing-down edge with 11 targets to 5. Hard to trust either as more than a flex. J Mason also got 3 of the team's 5 carries inside the 5. That's the touchdown role.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "committee",
+          "evidence": "J Mason 51% / A Jones 40% of carries"
+        },
+        {
+          "key": "goal_line",
+          "evidence": "J Mason: 3 of 5 carries inside the 5"
+        }
+      ]
+    },
+    "NE-rolling": {
+      "team_name": "New England Patriots",
+      "take": "This is a committee: R Stevenson 59% of the carries, C Kiner 31%. R Stevenson has the passing-down edge with 16 targets to 0. Hard to trust either as more than a flex. R Stevenson also got all 3 of the team's carries inside the 5. That's the touchdown role.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "committee",
+          "evidence": "R Stevenson 59% / C Kiner 31% of carries"
+        },
+        {
+          "key": "goal_line",
+          "evidence": "R Stevenson: 3 of 3 carries inside the 5"
+        }
+      ]
+    },
+    "NO-rolling": {
+      "team_name": "New Orleans Saints",
+      "take": "T Etienne is the lead back (56 carries, 58%) but not a workhorse: he played 45% of the snaps and A Estime still got 29 carries. T Etienne also got 8 of the team's 10 carries inside the 5. That's the touchdown role. Notice A Estime's carries climbing: 13% of the rush share early in this stretch, 37% in the last two games.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "lead_back",
+          "evidence": "T Etienne: 58% rush share, 45% snaps"
+        },
+        {
+          "key": "goal_line",
+          "evidence": "T Etienne: 8 of 10 carries inside the 5"
+        },
+        {
+          "key": "rb_up",
+          "evidence": "A Estime: rush share 13% -> 37% over 4"
+        }
+      ]
+    },
+    "NYG-rolling": {
+      "team_name": "New York Giants",
+      "take": "C Skattebo didn't play in Week 13 after taking 63% of the carries early in this stretch. D Singletary took 18% of the carries in Week 14. If C Skattebo sits again, D Singletary is the add. D Singletary got 2 of the team's 7 carries inside the 5. That's the touchdown role. C Skattebo had 6 high-value touches (catches plus carries inside the 10). Those are the touches that score fantasy points.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "rb_missed",
+          "evidence": "C Skattebo: 63% rush share early, missed [13]"
+        },
+        {
+          "key": "goal_line",
+          "evidence": "D Singletary: 2 of 7 carries inside the 5"
+        },
+        {
+          "key": "hvt",
+          "evidence": "C Skattebo: 6 high-value touches"
+        }
+      ]
+    },
+    "NYJ-rolling": {
+      "team_name": "New York Jets",
+      "take": "This is a committee: B Hall 48% of the carries, B Allen 48%. B Hall has the passing-down edge with 16 targets to 7. Hard to trust either as more than a flex. B Hall also got 2 of the team's 3 carries inside the 5. That's the touchdown role.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "committee",
+          "evidence": "B Hall 48% / B Allen 48% of carries"
+        },
+        {
+          "key": "goal_line",
+          "evidence": "B Hall: 2 of 3 carries inside the 5"
+        }
+      ]
+    },
+    "PHI-rolling": {
+      "team_name": "Philadelphia Eagles",
+      "take": "S Barkley is the lead back (45 carries, 60%) but not a workhorse: he played 43% of the snaps and W Shipley still got 20 carries. W Shipley's grip on the backfield is slipping: 42% of the carries early in this stretch, 13% lately.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "lead_back",
+          "evidence": "S Barkley: 60% rush share, 43% snaps"
+        },
+        {
+          "key": "rb_down",
+          "evidence": "W Shipley: rush share 42% -> 13% over 4"
+        }
+      ]
+    },
+    "PIT-rolling": {
+      "team_name": "Pittsburgh Steelers",
+      "take": "J Warren is the lead back (60 carries, 65%) but not a workhorse: he played 67% of the snaps and R Dowdle still got 24 carries. J Warren had 11 high-value touches (catches plus carries inside the 10). Those are the touches that score fantasy points.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "lead_back",
+          "evidence": "J Warren: 65% rush share, 67% snaps"
+        },
+        {
+          "key": "hvt",
+          "evidence": "J Warren: 11 high-value touches"
+        }
+      ]
+    },
+    "SEA-rolling": {
+      "team_name": "Seattle Seahawks",
+      "take": "Z Charbonnet is the lead back (76 carries, 62%) but not a workhorse: he played 65% of the snaps and E Wilson still got 24 carries. Z Charbonnet also got 6 of the team's 9 carries inside the 5. That's the touchdown role. Notice E Wilson's carries climbing: 0% of the rush share early in this stretch, 34% in the last two games.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "lead_back",
+          "evidence": "Z Charbonnet: 62% rush share, 65% snaps"
+        },
+        {
+          "key": "goal_line",
+          "evidence": "Z Charbonnet: 6 of 9 carries inside the 5"
+        },
+        {
+          "key": "rb_up",
+          "evidence": "E Wilson: rush share 0% -> 34% over 4"
+        }
+      ]
+    },
+    "SF-rolling": {
+      "team_name": "San Francisco 49ers",
+      "take": "C McCaffrey is the lead back (56 carries, 57%) but not a workhorse: he played 77% of the snaps and K Black still got 21 carries. C McCaffrey also got 3 of the team's 4 carries inside the 5. That's the touchdown role.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "lead_back",
+          "evidence": "C McCaffrey: 57% rush share, 77% snaps"
+        },
+        {
+          "key": "goal_line",
+          "evidence": "C McCaffrey: 3 of 4 carries inside the 5"
+        }
+      ]
+    },
+    "TB-rolling": {
+      "team_name": "Tampa Bay Buccaneers",
+      "take": "B Irving is a true workhorse: 74% of the snaps and 88% of the carries (80). B Irving also got 7 of the team's 8 carries inside the 5. That's the touchdown role.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "workhorse",
+          "evidence": "B Irving: 74% snaps, 88% rush share"
+        },
+        {
+          "key": "goal_line",
+          "evidence": "B Irving: 7 of 8 carries inside the 5"
+        }
+      ]
+    },
+    "TEN-rolling": {
+      "team_name": "Tennessee Titans",
+      "take": "No committee here. T Pollard played 90% of the snaps and took 96 of 112 carries. T Pollard also got 3 of the team's 4 carries inside the 5. That's the touchdown role.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "workhorse",
+          "evidence": "T Pollard: 90% snaps, 86% rush share"
+        },
+        {
+          "key": "goal_line",
+          "evidence": "T Pollard: 3 of 4 carries inside the 5"
+        }
+      ]
+    },
+    "WAS-rolling": {
+      "team_name": "Washington Commanders",
+      "take": "J Croskey-Merritt is the lead back (56 carries, 62%) but not a workhorse: he played 48% of the snaps and A Ekeler still got 20 carries. J Croskey-Merritt also got 7 of the team's 8 carries inside the 5. That's the touchdown role. A Ekeler is the passing-down back: 11 targets (10% of the team's) on 32% of the snaps. That's real value in PPR.",
+      "source": "template",
+      "signals": [
+        {
+          "key": "lead_back",
+          "evidence": "J Croskey-Merritt: 62% rush share, 48% snaps"
+        },
+        {
+          "key": "goal_line",
+          "evidence": "J Croskey-Merritt: 7 of 8 carries inside the 5"
+        },
+        {
+          "key": "pass_back",
+          "evidence": "A Ekeler: 10% target share, 22% rush share"
+        }
+      ]
+    }
+  }
+}
